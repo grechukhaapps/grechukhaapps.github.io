@@ -54,19 +54,19 @@
   No ads, fully offline, one-time purchase.</p>
 
   <div class="apps">
-    <a class="app" href="https://apps.apple.com/app/id6836879093">
+    <a class="app" data-app="OhCanada" href="https://apps.apple.com/app/id6836879093">
       <img src="icon-ohcanada.jpg" alt="OhCanada icon">
       <span><span class="name">OhCanada</span>
       <span class="desc">Canadian citizenship test — 400 questions from Discover Canada, translations in 5 languages</span></span>
       <span class="arrow">›</span>
     </a>
-    <a class="app" href="https://apps.apple.com/app/id6839672292">
+    <a class="app" data-app="DriveTest CA" href="https://apps.apple.com/app/id6839672292">
       <img src="icon-drivetest.jpg" alt="DriveTest CA icon">
       <span><span class="name">DriveTest CA</span>
       <span class="desc">Driving theory tests for Alberta and Ontario — all classes, road signs included</span></span>
       <span class="arrow">›</span>
     </a>
-    <a class="app" href="https://apps.apple.com/app/id6844791805">
+    <a class="app" data-app="GoCivics" href="https://apps.apple.com/app/id6844791805">
       <img src="icon-gocivics.jpg" alt="GoCivics icon">
       <span><span class="name">GoCivics</span>
       <span class="desc">US citizenship test — flashcards, reading and writing practice from the USCIS word lists</span></span>
@@ -74,12 +74,29 @@
     </a>
   </div>
 
-  <a class="quiz" href="https://grechukhaapps.github.io/emigrant-en/">
+  <a class="quiz" data-app="Emigrant Quiz" href="https://grechukhaapps.github.io/emigrant-en/">
     🧳 What kind of emigrant are you?
     <span>A fun little quiz for people living abroad, in English and Ukrainian</span>
   </a>
 
   <footer>All apps are for iOS only, for now.<br>Made with care in Edmonton, Canada.</footer>
 </main>
+
+<script>
+(function(){
+  var HIT = "https://emigrant.grechukhaapps.workers.dev/hit";
+  function send(event, app){
+    try {
+      fetch(HIT, { method: "POST", headers: { "Content-Type": "text/plain" }, keepalive: true,
+        body: JSON.stringify({ site: "hub", event: event, ref: document.referrer || "", arch: app || "" }) });
+    } catch (e) {}
+  }
+  send("view");
+  document.addEventListener("click", function(e){
+    var a = e.target && e.target.closest ? e.target.closest("a[data-app]") : null;
+    if (a) send("appstore", a.getAttribute("data-app"));
+  });
+})();
+</script>
 </body>
 </html>
