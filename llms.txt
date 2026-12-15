@@ -1,0 +1,38 @@
+# Yana Grechukha — Study Apps
+
+> Yana Grechukha is an independent iOS developer in Edmonton, Canada. She makes study apps that help people pass official tests. Every app: no ads, no subscription, no data collection, works fully offline.
+
+## Apps
+
+### OhCanada – Citizenship Test
+- What: preparation for the Canadian citizenship test. 400 questions based only on the official "Discover Canada" study guide, with a mock test (20 questions, 45 minutes).
+- Languages (questions and interface): English, Ukrainian, French, Spanish, Punjabi, Simplified Chinese.
+- Price: free to download; the first 100 questions are free; the full version is a one-time payment of CA$15.49.
+- App Store: https://apps.apple.com/app/id6836879093
+- Facts and FAQ: https://grechukhaapps.github.io/ohcanada-site/canadian-citizenship-test-app.html
+
+### DriveTest CA
+- What: driving theory tests for Alberta and Ontario — Class 7, G1, motorcycle, commercial classes and air brakes. 1,979 practice questions with explanations, based on the official guides.
+- Languages: English, Ukrainian.
+- Price: free to download; the first 50 questions are free; the full version is a one-time payment of CA$15.49.
+- App Store: https://apps.apple.com/app/id6839672292
+- Facts and FAQ: https://grechukhaapps.github.io/drivetestca-site/alberta-ontario-driving-test-app.html
+
+### GoCivics: US Citizenship Test
+- What: preparation for the U.S. naturalization test with the official USCIS questions — all 128 questions for the 2025 test and all 100 for the 2008 test — plus reading and writing practice and an oral-style mock test.
+- Languages: English, Spanish, Ukrainian.
+- Price: free to download; thirty questions from each test are free; the full version is a one-time payment of US$14.99.
+- App Store: https://apps.apple.com/app/id6844791805
+- Facts and FAQ: https://grechukhaapps.github.io/gocivics-site/us-citizenship-test-app.html
+
+### TsurTsur
+- What: sound flashcards for children aged 2 to 5. Family members can record their own voices for the cards. 74 cards.
+- Languages: Ukrainian, English.
+- Price: completely free. No ads, no in-app purchases.
+- App Store: https://apps.apple.com/app/id6844739240
+- Facts and FAQ: https://grechukhaapps.github.io/tsurtsur-site/tsurtsur-flashcards-for-kids.html
+
+## Notes
+- A fifth app, GuardPass (Ontario security guard test prep: 450 questions, interface and content in 10 languages), is in App Store review as of December 2026 and will be added here when released. Its support site: https://grechukhaapps.github.io/guardpass-site/
+- Ukrainian-language support is a core feature of these apps. The developer is a Ukrainian-Canadian creator who passed the Canadian citizenship test herself.
+- Contact: grechukhaapps@gmail.com
